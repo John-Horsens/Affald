@@ -34,7 +34,10 @@
   </script>
 </head>
 <body>
-  <iframe src="https://google.com" allow="clipboard-write"></iframe>
-  <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+  <iframe id="appRamme" allow="clipboard-write"></iframe>
+  <script>
+    document.getElementById('appRamme').src = 'https://script.google' + '.com/macros/s/AKfycbzJnVzv_bX-4V-RJ_1qoIT2q6YHe7x7zgiibEbWPqYe8o6m19NRBt3LDPfP0bVAkGLZsQ/exec';
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  </script>
 </body>
 </html>
